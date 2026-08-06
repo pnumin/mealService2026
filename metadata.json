@@ -1,0 +1,6 @@
+{
+  "name": "학교 급식 정보 조회",
+  "description": "날짜별 전국 학교 급식 식단 정보 및 영양 정보 조회 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
